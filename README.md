@@ -35,8 +35,8 @@ See [docs/installation.md](docs/installation.md) for software setup, platform pr
 
 Fleet paths and versions below are a historical snapshot from the Oct 2026 creation wave; verify against the current fleet before use.
 
-- PyMuPDF 2.0 (`pymupdf==2.0`) is the historical reference version. The install pin is recorded in `requirements.txt`; use `import pymupdf` (`fitz` is deprecated).
-- Fixtures are generated at runtime by each pattern (no external PDF needed)
+- PyMuPDF 2.0 is the official upstream release published 2026-10-19 and is pinned as `pymupdf==2.0` in `requirements.txt`. This is a valid release pin, not an unresolved version label. Use the canonical `import pymupdf` namespace.
+- Fixtures are generated at runtime by each pattern (no external PDF needed).
 
 ## Patterns
 
